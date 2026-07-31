@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <meta name="description" content="Site de currículo pessoal de Maria Júlia Barbosa, tradutora e programadora de Front-End iniciante">
+    <meta name="author" content="Maria Júlia Barbosa">
+    <meta name="keywords" content="programação, tecnologia, currículo, site pessoal, HTML, CSS, tradução, tradutora">
+    <meta name="robots" content="index, follow">
+    <title>Maria Júlia Barbosa currículo</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+    <img src="Assets/cofee.png">
+    <ul id="navBarLinks">
+        <li><a href="#aboutSection">Sobre mim</a></li>
+        <li><a href="#skillSection">Skills</a></li>
+        <li><a href="#projectSection">Projetos</a></li>
+        <li><a href="#contactSection">Contato</a></li>
+    </ul>
+    </nav>
+
+    <section id="homeSection">
+       <div id="photoHome"></div>
+        <div id="homeContent">
+            <div id="homeTexts">
+                <h1 class="title">Maria Júlia Barbosa</h1>
+                <h2>Tradutora e DEV Front-End</h2>
+                <div class="defaultButton downloadButtonFirst">
+                    <img src="Assets/Download.png">
+                    <a href="Sources/Curriculo.pdf" download="Curriculo.pdf">Baixar currículo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="aboutSection">
+        <div id="aboutMeTextsFlexContainer">
+            <div id="aboutMeTextsFlexItem">
+                <h1 class="title">Sobre mim</h1>
+                <p class="customLineHeight">Prazer! Eu sou a Maju, tenho 29 anos e sou de Uberlândia, Minas Gerais. Sou formada em Tradução pela Universidade Federal de Uberlândia, e atualmente estou estudando para ser desenvolvedora Front-End.</p>
+                <div class="defaultButton linkedinButton">
+                    <img src="Assets/seta.png">
+                    <a href="https://www.linkedin.com/in/maria-j%C3%BAlia-barbosa-3a684b224/" target="_blank">Confira meu LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div id="aboutMePhoto"></div>
+    </section>
+
+    <section id="skillSection">
+        <div class="overlay">
+            <h1 class="title">Skills</h1>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>GitHub</li>
+                <li>Inglês</li>
+                <li>Tradução ING-PT/PT-ING</li>
+            </ul>
+            <div class="defaultButton downloadButtonSecond">
+                    <img src="Assets/Download.png">
+                    <a href="Sources/Curriculo.pdf" download="Curriculo.pdf">Baixar currículo completo</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projectSection">
+        <h1 class="title">Projetos</h1>
+        <div class="projectsGrid">
+            <div class="containerProjects">
+                <h2 id="title2">Site de Links</h2>
+                <p class="customLineHeight">Nesse projeto eu desenvolvi um site de links da Bio para colocar nas minhas redes sociais. Utilizei as tecnologias HTML e CSS.</p>
+                <a class="defaultButton githubButton" href="https://github.com/Majubsn/Site-de-Links.git" target="_blank"><img src="Assets/Github icon.png">Ver no GitHub</a>
+            </div>
+            <div class="containerProjects">
+                <h2 id="title3">Formulário</h2>
+                <p class="customLineHeight">Nesse projeto eu desenvolvi um formulário fictício, para usar de modelo no futuro. Utilizei as tecnologias HTML, CSS e JS.</p>
+                <a class="defaultButton githubButton" href="https://github.com/Majubsn/Formulario.git" target="_blank"><img src="Assets/Github icon.png">Ver no GitHub</a>
+            </div>
+            <div class="containerProjects">
+                <h2 id="title4">To Do List</h2>
+                <p class="customLineHeight">Nesse projeto eu desenvolvi uma To Do List para me ajudar com as tarefas do dia a dia. Utilizei as tecnologias HTML, CSS e JS.</p>
+                <a class="defaultButton githubButton" href="https://github.com/Majubsn/ToDoList.git" target="_blank"><img src="Assets/Github icon.png">Ver no GitHub</a>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contactSection">
+        <div id="contactTexts">
+            <div id="contactTextsChild">
+                <h1 class="title">Contato</h1>
+                <p class="customLineHeight">Aqui estão todas as minhas formas de contato e redes sociais, listadas abaixo.</p>
+
+                <address class="emailAndPhone">
+                    <div class="contactItem">
+                        <img class="emailIcon" src="Assets/Email icon.png">
+                        <p>majuh00789@gmail.com</p>
+                    </div>
+                    <div class="contactItem">
+                        <img src="Assets/whats icon.png">
+                        <p>+55 (34) 9 9792-5137</p>
+                    </div>
+                </address>
+
+                <div class="socialMedia">
+                    <a href="https://www.linkedin.com/in/maria-j%C3%BAlia-barbosa-3a684b224/" target="_blank"><img src="Assets/linkedin icon.png"></a>
+                    <a href="https://www.instagram.com/majubsn/" target="_blank"><img src="Assets/insta icon.png"></a>
+                    <a href="https://github.com/Majubsn" target="_blank"><img src="Assets/Github icon.png"></a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div id="contactPhoto"></div>
+    </section>
+</body>
+</html>

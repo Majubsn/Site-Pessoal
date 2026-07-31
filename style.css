@@ -1,0 +1,422 @@
+:root{
+    --primary-color: #3c3c3c;
+    --secondary-color: rgb(210, 105, 30);
+    --third-color: #ffffff;
+    --darker-background: #222222;
+    --border-radius-base: 8px;
+}
+
+*{
+    font-family: "Rubik", sans-serif;
+}
+
+section{
+    min-height: 100vh;
+}
+
+nav{
+    background-color: #ededed;
+    display: flex;
+    width: 100%;
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 63px;
+    box-shadow: 0px 4px 4px 0px #00000025;
+
+    a{
+        color: var(--primary-color);
+        text-decoration: none;
+    }
+}
+
+.title{
+        color: var(--third-color);
+        font-size: 3.8rem;
+        text-transform: uppercase;
+}
+
+#navBarLinks{
+    display: flex;
+        
+    li{
+        padding-left: 73px;
+    }
+
+    li:last-child{
+        font-weight: bold;
+    }
+}
+
+ul{
+    display: flex;
+}
+
+#homeSection{
+    background-color: var(--darker-background);
+    padding-top: 65px;
+    display: flex;
+    justify-content: space-between;
+    
+    #photoHome{
+        width: 40vw;
+        height: calc(100vh - 65px);
+        background-image: url("Assets/Photos/maju_home.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+
+    #homeContent{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 60vw;
+
+        h2{
+            color: #b6b6b6;
+            font-weight: 400;
+            font-size: 2.4rem;
+            padding: 24px 0 64px 0;
+        } 
+
+    }
+}
+
+#aboutSection{
+    background-color: var(--secondary-color);
+    display: flex;
+
+    #aboutMeTextsFlexContainer{
+        padding-top: 65px;
+        width: 60vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        #aboutMeTextsFlexItem{
+            display: flex;
+            flex-direction: column;
+            text-align: justify;
+            width: 80%;
+        }
+    }
+
+    #aboutMePhoto{
+        width: 40vw;
+        height: 100vh - 75px;
+        background-image: url(Assets/Photos/maju_aboutme.jpeg);
+        background-size: cover;
+        background-position: center;
+    }
+
+    p{
+        padding-top: 50px;
+        font-size: 1.75rem;
+        color: var(--third-color);
+        padding-bottom: 70px;
+    }
+}
+
+#skillSection{
+    background-image: url("Assets/notebook.jpg");
+    background-size: cover;
+
+    .overlay{
+        height: 100vh;
+        width: 100%;
+        background-color: #ffffff70;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        h1{
+            color: #181717;
+            padding-bottom: 68px;
+        }
+
+        ul{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            max-width: 800px;
+            gap: 27px;
+            padding-bottom: 100px;
+        }
+
+        li{
+            background-color: #00000039;
+            padding: 12px 17px;
+            border-radius: var(--border-radius-base);
+            color: var(--third-color);
+            font-size: 1.93rem;
+        }
+    }
+}
+
+#projectSection{
+    display: flex;
+    flex-direction: column;
+    padding-left: 70px;
+    padding-top: 60px;
+    gap: 1.5rem;
+    background-color: #131313;
+
+    .projectsGrid{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    .containerProjects{
+        width: 300px;
+        height: 300px;
+        border: 5px solid var(--primary-color);
+        border-radius: 12px;
+        padding: 20px;
+        color: var(--third-color);
+
+        #title2{
+            color: var(--third-color);
+            font-size: 1.50rem;
+            text-decoration: underline;
+        }
+
+        #title3{
+            color: var(--third-color);
+            font-size: 1.50rem;
+            text-decoration: underline;
+        }
+
+        #title4{
+            color: var(--third-color);
+            font-size: 1.50rem;
+            text-decoration: underline;
+        }
+
+        p{
+            padding-top: 20px;
+        }
+    }
+}
+
+#contactSection{
+    background-color: rgb(31, 108, 252);
+    display: flex;
+
+    #contactTexts{
+        width: 60vw;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        h1{
+            padding-bottom: 60px;
+            text-decoration: underline;
+        }
+
+        p{
+            color: var(--third-color);
+        }
+
+        #contactTextsChild{
+            display: flex;
+            flex-direction: column;
+            width: 80%;
+            max-width: 700px;
+        }
+    }
+
+    #contactPhoto{
+        background-image: url("Assets/Photos/maju_contact.jpeg");
+        width: 40vw;
+        background-size: cover;
+    }
+}
+
+.defaultButton{
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    padding: 8px 14px;
+    color: var(--third-color);
+    border-radius: var(--border-radius-base);
+    cursor: pointer;
+
+    a{
+        padding-left: 11px;
+        color: var(--third-color);
+        text-decoration: none;
+    }
+}
+
+.downloadButtonFirst{
+    background-color: var(--secondary-color);
+}
+
+.downloadButtonSecond{
+    background-color: #131313;
+}
+
+.linkedinButton{
+    background-color: rgb(31, 31, 31);
+    padding: 14px 14px;
+}
+
+.customLineHeight{
+    line-height: 2.4rem;
+}
+
+.githubButton{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 24px;
+    cursor: pointer;
+    text-decoration: none;
+    background-color: var(--secondary-color);
+    margin-top: 10px;
+
+    a{
+        width: fit-content;
+        font-size: 1.20rem;
+    }
+
+    img{
+        width: 29px;
+        height: 29px;
+        margin-right: 10px;
+    }
+}
+
+.emailAndPhone{
+    padding-top: 40px;
+    padding-bottom: 100px;
+    font-style: normal;
+
+    .contactItem{
+        display: flex;
+        padding-top: 12px;
+
+        p{
+            padding-left: 14px;
+            padding-top: 5px;
+        }
+
+        .emailIcon{
+            width: 32px;
+        }
+    }
+}
+
+.socialMedia{
+    display: flex;
+    gap: 1rem;
+    cursor: pointer;
+
+    a{
+        background-color: #3756f3;
+        padding: 12px;
+        border-radius: var(--border-radius-base);
+    }
+
+    img{
+        height: 28px;
+    }
+}
+
+@media (orientation: portrait){
+    .title{
+        font-size: 2.6rem;
+    }
+
+    #homeSection{
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+
+        h2{
+            font-size: 1.71rem;
+        }
+
+        #homePhoto{
+            height: 30vh;
+            width: 30vh;
+            border-radius: 50%;
+            margin-bottom: 3.8rem;
+        }
+
+        #homeTexts{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    #aboutMePhoto{
+        display: none;
+    }
+
+    #aboutSection{
+        #aboutMeTextsFlexContainer{
+            width: 100vw;
+
+            #aboutMeTextsFlexItem{
+                align-items: center;
+            }
+        }
+    }
+
+    #contactSection{
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+        padding: 3.5rem 0;
+
+        h1{
+            text-align: center;
+        }
+        
+        #contactTextsChild{
+            align-items: center;
+        }
+
+        #contactTexts{
+            width: 100vw;
+        }
+
+        #contactPhoto{
+        height: 30vh;
+        width: 30vh;
+        border-radius: 50%;
+        margin-bottom: 1.8rem;
+        }
+
+        p{
+            text-align: justify;
+        }
+
+        .contactItem:last-child{
+            text-align: start;
+            img{
+                width: 1.75rem;
+                height: 1.75rem;
+            }
+        }
+    }
+}
+
+@media (max-width: 750px){
+    nav{
+        display: none;
+    }
+}
